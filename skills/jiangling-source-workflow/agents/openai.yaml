@@ -1,0 +1,3 @@
+interface:
+  display_name: "蒸馏流程编排"
+  short_description: "从素材获取到 Skill 交付的分阶段编排"
